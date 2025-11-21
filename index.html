@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Dinero Guardado</title>
+<script src="jc/scrip.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h2>Billetes y Monedas Válidos</h2>
+    <p>$1, $2, $5, $10, $20, $50, $100, $200, $500</p>
+
+          <h3>guardadito Dinero</h3>
+       
+    <select id="cantidadMeter">
+      
+         <option value="1">$1</option>
+      
+      <option value="2">$2</option>
+      
+      <option value="5">$5</option>
+      
+      <option value="10">$10</option>
+      
+      <option value="20">$20</option>
+      
+      <option value="50">$50</option>
+      
+      <option value="100">$100</option>
+      
+      <option value="200">$200</option>
+
+
+      <option value="500">$500</option>
+
+
+    </select>
+    <button onclick="meterDinero()">Guardar</button>
+
+    <h3>Retirar Dinero</h3>
+    <input type="number" id="cantidadSacar" placeholder="Cantidad a retirar">
+    <button onclick="sacarDinero()">Retirar</button>
+
+    <div class="saldo" id="saldo">Saldo actual: $0</div>
+
+    <h3>Historial de movimientos</h3>
+    <ul id="listaMovimientos"></ul>
+  </div>
+
+ 
+</body>
+</html>
